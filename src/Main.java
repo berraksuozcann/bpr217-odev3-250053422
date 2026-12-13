@@ -53,7 +53,7 @@ public class Main {
                 System.out.println("Oda Kliması açıldı.");
 
             } catch (AsiriYukException hata) {
-                System.out.println("Güç sınırı hatası: " + hata.getMessage());
+                System.out.println("Güç sınırı hatası: " + kapaliHata.getMessage());
             }
 
             System.out.println("Açık cihazların toplam gücü: " + ev.acikCihazlarinToplamGucu() + " W");
