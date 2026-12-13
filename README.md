@@ -3,11 +3,11 @@
 ## Öğrenci Bilgileri
 - Ad Soyad: Berrak Su Özcan
 - Öğrenci No: 250053422
-- Ders: BPR217
+- Ders: BPR217 Ödev 3 
 
 ## Proje Hakkında
 Bu proje, akıllı ev cihazlarının yönetimini Java ile gerçekleştirmektedir.
-Cihazların açılıp kapatılması, güç sınırının kontrol edilmesi,
+Cihazların açılıp kapatılması, güç sınırının kontrol edilmesi, akıllı ev cihazlarını yönetmek,
 sıcaklık ayarlama ve zamanlayıcı işlemleri uygulanmıştır.
 
 ## Kullanılan Teknolojiler
