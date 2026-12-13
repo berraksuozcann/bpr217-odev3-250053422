@@ -13,7 +13,7 @@ sıcaklık ayarlama ve zamanlayıcı işlemleri uygulanmıştır.
 ## Kullanılan Teknolojiler
 - Java
 - IntelliJ IDEA
-- Git ve GitHub
+- GitHub
 
 ## Çalıştırma
 1. Projeyi IntelliJ IDEA ile açın.
